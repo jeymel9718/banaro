@@ -1,0 +1,42 @@
+{
+  "site": {
+    "name": "Banaro",
+    "tagline": "Mobile applications, designed and shipped.",
+    "footer_rights": "All rights reserved."
+  },
+  "nav": {
+    "apps": "Apps",
+    "home": "Home"
+  },
+  "home": {
+    "hero_role": "Software engineer",
+    "hero_pitch": "I build mobile and web applications. Browse the apps below or read their privacy and terms pages.",
+    "cta_apps": "See the apps",
+    "about_heading": "About",
+    "featured_heading": "Featured apps"
+  },
+  "apps": {
+    "page_title": "Apps",
+    "page_description": "Mobile applications I have built.",
+    "internal_badge": "Internal",
+    "no_store_links": "Internal use only — not distributed publicly.",
+    "view_details": "View details",
+    "view_privacy": "Privacy policy",
+    "view_terms": "Terms of service",
+    "platforms_label": "Platforms",
+    "tech_stack_label": "Built with",
+    "screenshots_label": "Screenshots",
+    "internal_disclaimer": "This is an internal application used only by authorized staff. It is not distributed publicly and is not available on any app store. This page exists to provide the privacy policy and terms of service required for internal review processes."
+  },
+  "legal": {
+    "last_updated": "Last updated",
+    "contact": "Contact",
+    "governing_law": "Governing law",
+    "privacy_heading": "Privacy policy",
+    "terms_heading": "Terms of service"
+  },
+  "locale": {
+    "switch_to_en": "English",
+    "switch_to_es": "Español"
+  }
+}

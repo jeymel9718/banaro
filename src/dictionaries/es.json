@@ -1,0 +1,42 @@
+{
+  "site": {
+    "name": "Banaro",
+    "tagline": "Aplicaciones móviles, diseñadas y publicadas.",
+    "footer_rights": "Todos los derechos reservados."
+  },
+  "nav": {
+    "apps": "Aplicaciones",
+    "home": "Inicio"
+  },
+  "home": {
+    "hero_role": "Ingeniero de software",
+    "hero_pitch": "Construyo aplicaciones móviles y web. Explora las aplicaciones a continuación o consulta sus políticas de privacidad y términos.",
+    "cta_apps": "Ver las aplicaciones",
+    "about_heading": "Acerca de",
+    "featured_heading": "Aplicaciones destacadas"
+  },
+  "apps": {
+    "page_title": "Aplicaciones",
+    "page_description": "Aplicaciones móviles que he construido.",
+    "internal_badge": "Interna",
+    "no_store_links": "Uso interno — no se distribuye públicamente.",
+    "view_details": "Ver detalles",
+    "view_privacy": "Política de privacidad",
+    "view_terms": "Términos del servicio",
+    "platforms_label": "Plataformas",
+    "tech_stack_label": "Construida con",
+    "screenshots_label": "Capturas",
+    "internal_disclaimer": "Esta es una aplicación interna utilizada únicamente por personal autorizado. No se distribuye públicamente ni está disponible en ninguna tienda de aplicaciones. Esta página existe para ofrecer la política de privacidad y los términos del servicio requeridos por los procesos de revisión interna."
+  },
+  "legal": {
+    "last_updated": "Última actualización",
+    "contact": "Contacto",
+    "governing_law": "Ley aplicable",
+    "privacy_heading": "Política de privacidad",
+    "terms_heading": "Términos del servicio"
+  },
+  "locale": {
+    "switch_to_en": "English",
+    "switch_to_es": "Español"
+  }
+}
